@@ -1,8 +1,5 @@
 package com.example.examenandroid
 
-import Categoria
-import Estat
-import Tasca
 
 object TasquesRepository {
     val tasques = listOf(

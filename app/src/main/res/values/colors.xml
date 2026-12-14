@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="enCurs">#A84E00</color>
+    <color name="noComencada">#1565C0</color>
+    <color name="finalitzada">#1B5E20</color>
 </resources>

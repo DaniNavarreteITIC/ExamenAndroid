@@ -1,8 +1,6 @@
 package com.example.examenandroid
 
-import Categoria
-import TasquesAdapter
-import TasquesRepository
+
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.appcompat.widget.Toolbar
@@ -33,8 +31,8 @@ class TasquesFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        toolbar = view.findViewById(R.id.toolbar)
-        recyclerView = view.findViewById(R.id.recyclerView)
+        toolbar = view.findViewById(R.id.tbTasques)
+        recyclerView = view.findViewById(R.id.rvfragment_tasques)
         chipGroup = view.findViewById(R.id.chipGroup)
 
         setupRecyclerView()

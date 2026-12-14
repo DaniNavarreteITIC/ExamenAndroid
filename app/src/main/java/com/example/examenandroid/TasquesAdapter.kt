@@ -1,6 +1,5 @@
 package com.example.examenandroid
 
-import TascaViewHolder
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
@@ -22,6 +21,9 @@ class TasquesAdapter : RecyclerView.Adapter<TascaViewHolder>() {
 
     override fun onBindViewHolder(holder: TascaViewHolder, position: Int) {
         holder.renderitza(tasques[position])
+    }
+    override fun getItemCount(): Int {
+        return tasques.size
     }
 
 }
