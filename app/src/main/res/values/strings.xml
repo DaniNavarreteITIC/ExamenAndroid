@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">ExamenAndroid</string>
+    <string name="chipTotes">Totes</string>
+    <string name="chipFeina">Feina</string>
+    <string name="chipFamilia">Família</string>
+    <string name="chipPersonal">Personal</string>
 </resources>
