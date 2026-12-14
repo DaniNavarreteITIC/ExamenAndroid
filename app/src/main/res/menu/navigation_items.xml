@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/home"
+        android:title="@string/bnvHome"
+        android:icon="@drawable/home_24px" />
+    <item android:id="@+id/Wifi"
+        android:title="@string/bnvWifi"
+        android:icon="@drawable/android_wifi_3_bar_24px" />
+    <item android:id="@+id/Send"
+        android:title="@string/bnvSend"
+        android:icon="@drawable/send_24px" />
+</menu>

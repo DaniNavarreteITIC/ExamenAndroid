@@ -4,4 +4,7 @@
     <string name="chipFeina">Feina</string>
     <string name="chipFamilia">Família</string>
     <string name="chipPersonal">Personal</string>
+    <string name="bnvHome">Home</string>
+    <string name="bnvWifi">Wifi</string>
+    <string name="bnvSend">Send</string>
 </resources>
